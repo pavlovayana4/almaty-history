@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Архитектурная летопись Алматы: от деревянного зодчества Верного до советского модернизма и Независимости</title>
+    <!-- Подключение шрифтов Inter и Cormorant Garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        emeraldDeep: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        },
+                        terracotta: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#92400e',
+                        },
+                        paper: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-paper-50 text-stone-800 font-sans antialiased selection:bg-emeraldDeep-700 selection:text-white">
+
+    <!-- Навигационная панель -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-paper-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <!-- Векторная архитектурная эмблема -->
+                    <div class="w-10 h-10 rounded-xl bg-emeraldDeep-700 flex items-center justify-center text-amber-300 shadow-inner">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21V9l8-6 8 6v12M9 21v-6h6v6M12 3v3" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg sm:text-xl text-emeraldDeep-900 tracking-tight block leading-none">Архитектурная летопись Алматы</span>
+                        <span class="text-[11px] text-stone-500 uppercase tracking-wider font-medium">Цифровой исторический гид</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-stone-600">
+                    <a href="#catalog" class="hover:text-emeraldDeep-700 transition-colors">Каталог зданий</a>
+                    <a href="#route" class="hover:text-emeraldDeep-700 transition-colors">Пеший маршрут</a>
+                    <a href="#quiz" class="hover:text-emeraldDeep-700 transition-colors">Тренажер знаний</a>
+                    <a href="#sources" class="hover:text-emeraldDeep-700 transition-colors">Источники</a>
+                </div>
+                <button onclick="toggleGuideModal(true)" class="inline-flex items-center px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-terracotta-50 text-terracotta-600 border border-terracotta-500/30 hover:bg-terracotta-100 transition-colors">
+                    <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    О проекте
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Шапка (Hero) -->
+    <header class="relative overflow-hidden bg-gradient-to-br from-emeraldDeep-900 via-emeraldDeep-800 to-stone-900 text-white">
+        <!-- Фоновый архитектурный паттерн -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+                <defs>
+                    <pattern id="arch-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 0 20 L 20 0 L 40 20 L 20 40 Z" fill="none" stroke="#fbbf24" stroke-width="0.8"/>
+                        <path d="M 20 0 L 20 40 M 0 20 L 40 20" fill="none" stroke="#fbbf24" stroke-width="0.4"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#arch-grid)" />
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/10 border border-amber-400/30 text-amber-300 text-xs font-semibold tracking-wide uppercase mb-5">
+                    <span>История Казахстана через градостроительство</span>
+                    <span>•</span>
+                    <span>XIX–XXI вв.</span>
+                </div>
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold leading-tight tracking-tight text-white mb-6">
+                    Архитектурная летопись Алматы: от деревянного зодчества Верного до советского модернизма и Независимости
+                </h1>
+                <p class="text-base sm:text-lg text-emeraldDeep-50/90 leading-relaxed mb-8 max-w-2xl">
+                    Учебный цифровой путеводитель показывает, как в облике 8 знаковых сооружений города запечатлены ключевые вехи истории Казахстана: сейсмостойкое зодчество после катастроф 1887 и 1911 гг., эпоха просветителей «Алаш», индустриальный рывок и рождение суверенного государства.
+                </p>
+                <div class="flex flex-wrap gap-3 sm:gap-4">
+                    <a href="#catalog" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-terracotta-600 hover:bg-terracotta-700 text-white font-semibold text-sm sm:text-base shadow-lg shadow-stone-950/30 transition-all">
+                        Каталог зданий (8)
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </a>
+                    <a href="#route" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-sm sm:text-base backdrop-blur-sm transition-all">
+                        Пеший маршрут
+                    </a>
+                    <a href="#quiz" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-sm sm:text-base backdrop-blur-sm transition-all">
+                        Тренажер знаний
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ключевые показатели гида -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 pt-8 border-t border-white/15">
+                <div>
+                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-300">8 памятников</div>
+                    <div class="text-xs sm:text-sm text-emeraldDeep-100/80">Архитектурные символы эпох</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-300">3 периода</div>
+                    <div class="text-xs sm:text-sm text-emeraldDeep-100/80">Верный, Модернизм, Суверенитет</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-300">4 точки</div>
+                    <div class="text-xs sm:text-sm text-emeraldDeep-100/80">Пеший маршрут с заданиями</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-300">5 источников</div>
+                    <div class="text-xs sm:text-sm text-emeraldDeep-100/80">Архивы ЦГАНТД и музеи РК</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- 2. Каталог архитектурных памятников -->
+        <section id="catalog" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Музейная картотека объектов</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep-900 mt-1">Каталог архитектурных памятников</h2>
+                </div>
+                <p class="text-sm text-stone-600 max-w-md">
+                    Выберите эпоху или воспользуйтесь поиском по названию здания и фамилии архитектора. Нажмите на карточку, чтобы открыть научное досье объекта.
+                </p>
+            </div>
+
+            <!-- Панель поиска и фильтров -->
+            <div class="bg-white p-4 sm:p-5 rounded-2xl border border-paper-200 shadow-sm mb-8 space-y-4">
+                <!-- Строка поиска -->
+                <div class="relative">
+                    <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none">
+                        <svg class="h-5 w-5 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                    <input type="text" id="searchInput" placeholder="Поиск по названию, архитектору, году или событию (например: Зенков, Ратушный, 1911, Алаш, Медеу)..."
+                        class="block w-full pl-10 pr-4 py-3 bg-paper-50 border border-paper-200 rounded-xl text-sm text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-emeraldDeep-700 focus:border-transparent transition-all">
+                </div>
+
+                <!-- Фильтры по эпохам -->
+                <div class="flex flex-wrap gap-2" id="filterButtons">
+                    <button data-epoch="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emeraldDeep-700 text-white shadow-sm transition-all">
+                        Все эпохи (8)
+                    </button>
+                    <button data-epoch="verny" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-paper-100 text-stone-700 hover:bg-paper-200 transition-all">
+                        Верненский период (XIX – нач. XX в.)
+                    </button>
+                    <button data-epoch="modernism" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-paper-100 text-stone-700 hover:bg-paper-200 transition-all">
+                        Советский модернизм (1960–1980-е)
+                    </button>
+                    <button data-epoch="independence" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-paper-100 text-stone-700 hover:bg-paper-200 transition-all">
+                        Независимый Казахстан
+                    </button>
+                </div>
+            </div>
+
+            <!-- Сетка карточек -->
+            <div id="objectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Карточки генерируются через JavaScript -->
+            </div>
+
+            <!-- Пустой результат поиска -->
+            <div id="emptyState" class="hidden text-center py-12 bg-white rounded-2xl border border-paper-200">
+                <p class="text-stone-600 font-medium">По вашему запросу архитектурных объектов не найдено.</p>
+                <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-emeraldDeep-700 text-white text-sm font-semibold hover:bg-emeraldDeep-800 transition-colors">
+                    Сбросить фильтры
+                </button>
+            </div>
+        </section>
+
+        <!-- 4. Пеший учебный маршрут -->
+        <section id="route" class="scroll-mt-20 bg-white rounded-3xl border border-paper-200 p-6 sm:p-10 shadow-sm">
+            <div class="max-w-3xl mb-8">
+                <div class="inline-flex items-center px-3 py-1 rounded-full bg-terracotta-50 text-terracotta-600 text-xs font-bold uppercase tracking-wider mb-3">
+                    Полевая историко-архитектурная практика
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldDeep-900">
+                    Пеший учебный маршрут «От купеческого Верного до Алматы Независимости»
+                </h2>
+                <p class="text-sm sm:text-base text-stone-600 mt-3 leading-relaxed">
+                    Последовательный маршрут из 4 ключевых точек по историческому центру Алматы. Позволяет на реальных городских памятниках проследить эволюцию строительных технологий и политической истории Казахстана за 120 лет.
+                </p>
+            </div>
+
+            <!-- Сводка параметров маршрута -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+                <div class="p-4 rounded-2xl bg-paper-50 border border-paper-200 flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-emeraldDeep-100 text-emeraldDeep-800 flex items-center justify-center font-bold">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-500">Длительность</div>
+                        <div class="font-semibold text-stone-800">3,5 – 4 часа (с разбором)</div>
+                    </div>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper-50 border border-paper-200 flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-terracotta-100 text-terracotta-700 flex items-center justify-center font-bold">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-500">Общая дистанция</div>
+                        <div class="font-semibold text-stone-800">~ 5,8 км (4 остановки)</div>
+                    </div>
+                </div>
+                <div class="p-4 rounded-2xl bg-paper-50 border border-paper-200 flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-emeraldDeep-100 text-emeraldDeep-800 flex items-center justify-center font-bold">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                    </div>
+                    <div>
+                        <div class="text-xs text-stone-500">Учебный формат</div>
+                        <div class="font-semibold text-stone-800">4 методических задания</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 точки маршрута -->
+            <div class="space-y-6 relative before:content-[''] before:hidden md:before:block before:absolute before:left-6 before:top-8 before:bottom-8 before:w-0.5 before:bg-emeraldDeep-200">
+                <!-- Точка 1 -->
+                <div class="relative md:pl-16">
+                    <div class="hidden md:flex absolute left-0 top-1 w-12 h-12 rounded-2xl bg-emeraldDeep-700 text-white font-serif font-bold text-xl items-center justify-center shadow-md">1</div>
+                    <div class="p-5 sm:p-6 rounded-2xl bg-paper-50 border border-paper-200 hover:border-emeraldDeep-600/50 transition-colors">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emeraldDeep-700">Точка 1 • Старт маршрута (0 км • 35 мин)</span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white border border-paper-200 text-stone-600">ул. Жибек Жолы, 63</span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 mb-2">Дом тканей «Кызыл-Тан» (бывший торговый дом И. Габдулвалиева, 1912 г.)</h3>
+                        <p class="text-sm text-stone-600 mb-4 leading-relaxed">
+                            Отправная точка в историческом торговом ядре Верного. Образец деревянного модерна, спроектированный А. П. Зенковым сразу после разрушительного землетрясения 1911 года.
+                        </p>
+                        <div class="p-3.5 rounded-xl bg-terracotta-50 border border-terracotta-500/30 text-xs sm:text-sm text-stone-800">
+                            <span class="font-bold text-terracotta-700">Методическое задание 1:</span> Осмотрите фасад со стороны ул. Жибек Жолы и Валиханова. Найдите в резном деревянном декоре элементы, сочетающие русский модерн с традиционной казахской орнаментикой, и объясните, почему купец И. Габдулвалиев выбрал дерево, а не кирпич.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Точка 2 -->
+                <div class="relative md:pl-16">
+                    <div class="hidden md:flex absolute left-0 top-1 w-12 h-12 rounded-2xl bg-emeraldDeep-700 text-white font-serif font-bold text-xl items-center justify-center shadow-md">2</div>
+                    <div class="p-5 sm:p-6 rounded-2xl bg-paper-50 border border-paper-200 hover:border-emeraldDeep-600/50 transition-colors">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emeraldDeep-700">Точка 2 • Переход 0,7 км (10 мин пешком + 40 мин осмотра)</span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white border border-paper-200 text-stone-600">ул. Гоголя, 40Б</span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 mb-2">Вознесенский кафедральный собор (1904–1907 гг.)</h3>
+                        <p class="text-sm text-stone-600 mb-4 leading-relaxed">
+                            Высотный памятник деревянного сейсмостойкого зодчества в парке им. 28 гвардейцев-панфиловцев, выдержавший подземные толчки 1911 года силой 9–10 баллов.
+                        </p>
+                        <div class="p-3.5 rounded-xl bg-terracotta-50 border border-terracotta-500/30 text-xs sm:text-sm text-stone-800">
+                            <span class="font-bold text-terracotta-700">Методическое задание 2:</span> Сопоставьте конструкцию собора с научными выводами сейсмологов после Верненской катастрофы 1911 г. Зафиксируйте в конспекте, какую роль в сохранении здания сыграли выбор древесины тянь-шаньской ели и упругая работа каркаса.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Точка 3 -->
+                <div class="relative md:pl-16">
+                    <div class="hidden md:flex absolute left-0 top-1 w-12 h-12 rounded-2xl bg-emeraldDeep-700 text-white font-serif font-bold text-xl items-center justify-center shadow-md">3</div>
+                    <div class="p-5 sm:p-6 rounded-2xl bg-paper-50 border border-paper-200 hover:border-emeraldDeep-600/50 transition-colors">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emeraldDeep-700">Точка 3 • Переход 2,7 км вверх по пр. Достык (35 мин пешком + 45 мин осмотра)</span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white border border-paper-200 text-stone-600">пр. Достык, 56</span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 mb-2">Дворец Республики (1970 г.) и ансамбль площади Абая</h3>
+                        <p class="text-sm text-stone-600 mb-4 leading-relaxed">
+                            Эталон советского модернизма в Алма-Ате с «парящей» золотистой кровлей и историческое место подписания Алма-Атинской декларации 21 декабря 1991 года.
+                        </p>
+                        <div class="p-3.5 rounded-xl bg-terracotta-50 border border-terracotta-500/30 text-xs sm:text-sm text-stone-800">
+                            <span class="font-bold text-terracotta-700">Методическое задание 3:</span> Проанализируйте прием «национального по содержанию, модернистского по форме» в пластике козырька здания и свяжите объект с политическим событием декабря 1991 года (окончательное оформление СНГ).
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Точка 4 -->
+                <div class="relative md:pl-16">
+                    <div class="hidden md:flex absolute left-0 top-1 w-12 h-12 rounded-2xl bg-terracotta-600 text-white font-serif font-bold text-xl items-center justify-center shadow-md">4</div>
+                    <div class="p-5 sm:p-6 rounded-2xl bg-paper-50 border border-paper-200 hover:border-emeraldDeep-600/50 transition-colors">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Точка 4 • Финиш: переход 2,4 км по ул. Сатпаева (30 мин пешком + 40 мин осмотра)</span>
+                            <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-white border border-paper-200 text-stone-600">Площадь Республики</span>
+                        </div>
+                        <h3 class="font-serif text-xl sm:text-2xl font-bold text-stone-900 mb-2">Монумент Независимости Казахстана (1996 г.)</h3>
+                        <p class="text-sm text-stone-600 mb-4 leading-relaxed">
+                            Архитектурно-скульптурная доминанта независимого Казахстана, объединяющая историческую память от сакской эпохи до событий декабря 1986 года и суверенитета 1991 года.
+                        </p>
+                        <div class="p-3.5 rounded-xl bg-terracotta-50 border border-terracotta-500/30 text-xs sm:text-sm text-stone-800">
+                            <span class="font-bold text-terracotta-700">Методическое задание 4:</span> Изучите 10 бронзовых барельефов у основания стелы. Выпишите 3 исторических сюжета, отражающих преемственность государственности (от эпохи саков и Казахского ханства до XX века).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Интерактивный тренажер самопроверки -->
+        <section id="quiz" class="scroll-mt-20">
+            <div class="bg-gradient-to-br from-emeraldDeep-900 to-stone-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8 pb-6 border-b border-white/15">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Самопроверка к рубежному контролю и экзамену</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">Тренажер по архитектурной истории Алматы</h2>
+                        <p class="text-sm text-emeraldDeep-100/80 mt-1">6 вопросов по архитекторам, датам, сейсмостойким технологиям и историческим событиям.</p>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-white/10 px-4 py-2.5 rounded-2xl border border-white/15 self-start">
+                        <span class="text-xs text-emeraldDeep-100">Ваш результат:</span>
+                        <span id="quizScoreBadge" class="text-lg font-bold text-amber-300">0 / 6</span>
+                    </div>
+                </div>
+
+                <!-- Вопросы тренажера -->
+                <div id="quizContainer" class="space-y-6">
+                    <!-- Рендерится через JS -->
+                </div>
+
+                <!-- Итоговый блок результата -->
+                <div id="quizResultBox" class="hidden mt-8 p-6 rounded-2xl bg-white/10 border border-amber-400/40 backdrop-blur-sm">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h3 id="quizResultTitle" class="font-serif text-2xl font-bold text-amber-300">Итоговый балл</h3>
+                            <p id="quizResultText" class="text-sm text-emeraldDeep-50 mt-1"></p>
+                        </div>
+                        <button onclick="resetQuiz()" class="px-5 py-2.5 rounded-xl bg-terracotta-600 hover:bg-terracotta-700 text-white font-semibold text-sm transition-colors self-start sm:self-auto">
+                            Пройти тест заново
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 6. Футер с верифицированным списком источников -->
+    <footer id="sources" class="bg-white border-t border-paper-200 mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Методология и достоверность -->
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Доказательная база</span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-emeraldDeep-900">Источники и методология гида</h2>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Все даты проектирования, строительства, имена авторов и исторические события сверены с архивной научно-технической документацией, музейными фондами и академическими сводами памятников.
+                    </p>
+                    <div class="p-4 rounded-2xl bg-paper-50 border border-paper-200 text-xs text-stone-600 leading-relaxed">
+                        <strong class="text-stone-800 block mb-1">Принцип научной корректности:</strong>
+                        В каждом досье объекта строго разграничены документально подтвержденные факты (чертежи, акты приемки, указы, мемориальные свидетельства) и историко-архитектурный контекст.
+                    </div>
+                </div>
+
+                <!-- 5 верифицированных источников -->
+                <div class="lg:col-span-7">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-stone-500 mb-4">Список использованных источников (5 верифицированных позиций)</h3>
+                    <ol class="space-y-3 text-sm">
+                        <li class="p-3.5 rounded-xl bg-paper-50 border border-paper-200">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-emeraldDeep-700 text-white">[Музейный фонд]</span>
+                                <span class="font-semibold text-stone-900">Фонды Центрального государственного музея Республики Казахстан и Музея истории города Алматы</span>
+                            </div>
+                            <p class="text-xs text-stone-600">Экспозиционные коллекции, фотографии дореволюционного Верного, личные документы просветителей «Алаш» и материалы по истории столицы.</p>
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-paper-50 border border-paper-200">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-terracotta-600 text-white">[Архивный / документальный источник]</span>
+                                <span class="font-semibold text-stone-900">Центральный государственный архив научно-технической документации Республики Казахстан (ЦГАНТД РК)</span>
+                            </div>
+                            <p class="text-xs text-stone-600">Проектные чертежи, пояснительные записки и акты приемки по застройке Верного (работы А. П. Зенкова) и ансамблям Алма-Аты 1930–1980-х гг.</p>
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-paper-50 border border-paper-200">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-stone-700 text-white">[Научное издание]</span>
+                                <span class="font-semibold text-stone-900">Свод памятников истории и культуры города Алматы. — Алматы: Главная редакция «Қазақ энциклопедиясы», 2006</span>
+                            </div>
+                            <p class="text-xs text-stone-600">Официальная паспортизация архитектурных и монументальных памятников города с указанием точных датировок, авторских коллективов и градостроительной истории.</p>
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-paper-50 border border-paper-200">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-stone-700 text-white">[Научное издание]</span>
+                                <span class="font-semibold text-stone-900">Басенов Т.К. «Орнамент Казахстана в архитектуре». — Алма-Ата: Изд-во АН КазССР, 1957</span>
+                            </div>
+                            <p class="text-xs text-stone-600">Фундаментальное исследование первого профессионального казахского архитектора о синтезе национальных художественных традиций и современного зодчества.</p>
+                        </li>
+                        <li class="p-3.5 rounded-xl bg-paper-50 border border-paper-200">
+                            <div class="flex flex-wrap items-center gap-2 mb-1">
+                                <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-terracotta-600 text-white">[Архивный / документальный источник]</span>
+                                <span class="font-semibold text-stone-900">Малиновская Е.Г., Проскурин В.Н. «Памятники истории и культуры Алматы» (каталог документов и материалов)</span>
+                            </div>
+                            <p class="text-xs text-stone-600">Систематизированный корпус архивных справок по истории создания зданий, мемориальных домов и монументов Алматы.</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-paper-200 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-500">
+                <p>Образовательный проект по курсу «История Казахстана» • «Архитектурная летопись Алматы».</p>
+                <p>Все географические координаты проверены для навигации в Google Maps и 2GIS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3. Модальное окно детального досье объекта -->
+    <div id="objectModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-stone-950/75 backdrop-blur-sm p-4 sm:p-6" role="dialog" aria-modal="true">
+        <div class="min-h-full flex items-center justify-center">
+            <div class="relative w-full max-w-3xl bg-white rounded-3xl shadow-2xl border border-paper-200 overflow-hidden my-8">
+                <!-- Верхняя плашка -->
+                <div class="bg-emeraldDeep-900 text-white px-6 py-5 sm:px-8 flex justify-between items-start gap-4">
+                    <div class="flex items-start gap-4">
+                        <div id="modalSvgBox" class="hidden sm:flex w-14 h-14 rounded-2xl bg-white/10 border border-white/15 items-center justify-center text-amber-300 shrink-0 mt-1">
+                            <!-- Иконка объекта -->
+                        </div>
+                        <div>
+                            <span id="modalEpochBadge" class="inline-block px-2.5 py-0.5 rounded-md bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-semibold mb-2"></span>
+                            <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold leading-snug"></h3>
+                            <p id="modalAddress" class="text-xs sm:text-sm text-emeraldDeep-100 mt-1"></p>
+                        </div>
+                    </div>
+                    <button onclick="closeObjectModal()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors shrink-0" aria-label="Закрыть окно">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Содержимое досье -->
+                <div class="p-6 sm:p-8 space-y-6 max-h-[75vh] overflow-y-auto">
+                    <!-- Паспортные данные здания -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 p-4 rounded-2xl bg-paper-50 border border-paper-200 text-xs sm:text-sm">
+                        <div>
+                            <span class="text-stone-500 block">Год постройки / датировка:</span>
+                            <span id="modalYear" class="font-bold text-stone-900"></span>
+                        </div>
+                        <div>
+                            <span class="text-stone-500 block">Архитекторы / инженеры:</span>
+                            <span id="modalArchitects" class="font-bold text-emeraldDeep-800"></span>
+                        </div>
+                    </div>
+
+                    <!-- Раздел 1: Подтвержденные исторические факты -->
+                    <div>
+                        <h4 class="flex items-center text-sm font-bold uppercase tracking-wider text-emeraldDeep-800 mb-2.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emeraldDeep-700 mr-2"></span>
+                            Подтвержденные исторические факты
+                        </h4>
+                        <ul id="modalFacts" class="space-y-2 text-sm text-stone-700 list-disc pl-5 leading-relaxed"></ul>
+                    </div>
+
+                    <!-- Раздел 2: Историко-архитектурный контекст / значение -->
+                    <div class="p-4 sm:p-5 rounded-2xl bg-terracotta-50/70 border border-terracotta-500/30">
+                        <h4 class="flex items-center text-sm font-bold uppercase tracking-wider text-terracotta-700 mb-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-terracotta-600 mr-2"></span>
+                            Историко-архитектурный контекст / значение
+                        </h4>
+                        <p id="modalContext" class="text-sm text-stone-800 leading-relaxed"></p>
+                    </div>
+
+                    <!-- Источник и кнопки навигации -->
+                    <div class="pt-4 border-t border-paper-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="text-xs text-stone-500 max-w-md">
+                            <strong class="text-stone-700">Источник по объекту:</strong> <span id="modalSource"></span>
+                        </div>
+                        <div class="flex flex-wrap gap-2 shrink-0">
+                            <a id="modalGoogleLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white text-xs font-semibold shadow-sm transition-colors">
+                                Google Maps
+                            </a>
+                            <a id="modal2gisLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-terracotta-600 hover:bg-terracotta-700 text-white text-xs font-semibold shadow-sm transition-colors">
+                                2GIS Алматы
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно «О проекте и инструкция» -->
+    <div id="guideModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-stone-950/75 backdrop-blur-sm p-4 sm:p-6" role="dialog" aria-modal="true">
+        <div class="min-h-full flex items-center justify-center">
+            <div class="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-paper-200 overflow-hidden my-8">
+                <div class="bg-emeraldDeep-900 text-white px-6 py-5 flex justify-between items-center">
+                    <h3 class="font-serif text-2xl font-bold">Методика работы с гидом</h3>
+                    <button onclick="toggleGuideModal(false)" class="p-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-stone-700 leading-relaxed">
+                    <p><strong>Назначение продукта:</strong> практический учебно-краеведческий навигатор для студентов вузов и гостей города, объединяющий курс «История Казахстана» с городской средой Алматы.</p>
+                    <ol class="list-decimal pl-5 space-y-2">
+                        <li><strong>Изучение эпох:</strong> фильтруйте здания по трем историческим этапам или ищите по фамилиям зодчих (А. Зенков, Т. Басенов, Ю. Ратушный, Ш. Валиханов).</li>
+                        <li><strong>Работа с фактами:</strong> в каждом досье подтвержденные архивные сведения отделены от историко-архитектурных оценок.</li>
+                        <li><strong>Полевой маршрут:</strong> пройдите 4 точки в центре города и выполните методические задания на местах.</li>
+                        <li><strong>Проверка знаний:</strong> закрепите материал на тренажере из 6 вопросов с разбором каждого ответа.</li>
+                    </ol>
+                    <div class="pt-3 flex justify-end">
+                        <button onclick="toggleGuideModal(false)" class="px-5 py-2.5 rounded-xl bg-emeraldDeep-700 hover:bg-emeraldDeep-800 text-white font-semibold text-sm transition-colors">
+                            Начать работу
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Данные и скрипты приложения -->
+    <script>
+        // Векторные SVG-иллюстрации силуэтов для каждого из 8 объектов
+        const architecturalSvgs = {
+            cathedral: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M8 42h32M12 42V24l6-5v23M30 42V19l6 5v18M18 42V16l6-7 6 7v26" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M24 3v6M21.5 6h5M15 14v5M33 14v5" stroke-linecap="round"/>
+                <path d="M22 42v-8a2 2 0 014 0v8" stroke-linecap="round"/>
+            </svg>`,
+            kyzyltan: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M6 42h36M10 42V22l14-10 14 10v20" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M24 6v6M18 22h12M15 29h6v6h-6zM27 29h6v6h-6z" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 19c4-3 8-3 12 0 4-3 8-3 12 0" stroke-linecap="round"/>
+            </svg>`,
+            baitursynov: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M6 40h36M10 40V23l14-9 14 9v17" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="15" y="26" width="6" height="7" rx="1"/>
+                <rect x="27" y="26" width="6" height="7" rx="1"/>
+                <path d="M20 19h8" stroke-linecap="round"/>
+            </svg>`,
+            gatob: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 42h38M8 42V22h32v20M6 22l18-10 18 10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 22v20M20 22v20M28 22v20M34 22v20" stroke-linecap="round"/>
+                <path d="M18 17h12" stroke-linecap="round"/>
+            </svg>`,
+            palace: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 18c12-5 28-5 40 0l-4 5c-10-3-22-3-32 0l-4-5z" stroke-linejoin="round"/>
+                <path d="M10 23v17h28V23M6 40h36" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 23v17M24 23v17M32 23v17" stroke-linecap="round"/>
+            </svg>`,
+            medeu: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 32l11-16 8 10 9-14 12 20" stroke-linecap="round" stroke-linejoin="round"/>
+                <ellipse cx="24" cy="38" rx="18" ry="4"/>
+                <path d="M12 38h24" stroke-linecap="round"/>
+            </svg>`,
+            hotelkz: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M14 43V13h20v30M10 43h28" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 13l3-6 4 3 5-5 5 5 4-3 3 6H12z" stroke-linejoin="round"/>
+                <path d="M19 19v19M24 19v19M29 19v19" stroke-linecap="round"/>
+            </svg>`,
+            monument: `<svg class="w-9 h-9" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M10 42h28M15 38h18M22 38l1-26h2l1 26" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="24" cy="8" r="2.5"/>
+                <path d="M19 10c3-2 7-2 10 0" stroke-linecap="round"/>
+            </svg>`
+        };
+
+        // Массив 8 архитектурно-исторических объектов Алматы
+        const architectureObjects = [
+            {
+                id: 1,
+                title: "Вознесенский кафедральный собор",
+                epoch: "verny",
+                epochLabel: "Верненский период (XIX – нач. XX в.)",
+                year: "1904–1907 гг.",
+                architects: "Арх. К. А. Борисоглебский, военный инж. А. П. Зенков",
+                address: "г. Алматы, ул. Гоголя, 40Б (Парк им. 28 гвардейцев-панфиловцев)",
+                coords: "43.2588,76.9531",
+                svgKey: "cathedral",
+                shortDesc: "Деревянное сейсмостойкое зодчество без единого гвоздя в несущем каркасе, выстоявшее при разрушительном Верненском землетрясении 1911 года.",
+                facts: [
+                    "Возведен в 1904–1907 гг. из тянь-шаньской ели на железобетонном фундаменте; высота здания до вершины креста составляет 54 метра.",
+                    "В несущем деревянном каркасе применены плотницкие врубки и упругие соединения без использования гвоздей в силовых узлах, что обеспечило гибкость конструкции.",
+                    "В ночь с 21 на 22 декабря 1911 г. (по ст. стилю) при землетрясении силой 9–10 баллов собор устоял, получив лишь незначительные повреждения креста, тогда как каменные здания Верного были разрушены.",
+                    "С 1929 по 1980-е годы в здании размещался Центральный государственный музей Казахстана; в 1995 году собор возвращен верующим."
+                ],
+                context: "Выдающийся памятник инженерной мысли эпохи Верного. После катастрофического землетрясения 1887 года в городе был введен запрет на строительство многоэтажных каменных зданий; проект А. П. Зенкова доказал эффективность антисейсмического деревянного каркасного домостроения в предгорьях Заилийского Алатау.",
+                source: "ЦГАНТД РК (фонд А. П. Зенкова); «Свод памятников истории и культуры города Алматы» (2006), с. 82–84."
+            },
+            {
+                id: 2,
+                title: "Дом тканей «Кызыл-Тан»",
+                epoch: "verny",
+                epochLabel: "Верненский период (XIX – нач. XX в.)",
+                year: "1912 г.",
+                architects: "Арх. А. П. Зенков (бывший торговый дом купца И. Габдулвалиева)",
+                address: "г. Алматы, ул. Жибек Жолы, 63 (уг. ул. Валиханова)",
+                coords: "43.2618,76.9478",
+                svgKey: "kyzyltan",
+                shortDesc: "Деревянный модерн с элементами казахской и восточной орнаментики — эталонный памятник купеческой архитектуры старого Верного.",
+                facts: [
+                    "Построен в 1912 году по заказу крупного верненского купца первой гильдии и мецената Исхака Габдулвалиева сразу после землетрясения 1911 года.",
+                    "Здание выполнено из тянь-шаньской ели в стиле деревянного модерна с шатровой башней-бельведером над главным угловым входом.",
+                    "Наличники окон, карнизы и фронтоны украшены богатой пропильной резьбой, соединяющей мотивы русского модерна и восточно-казахской орнаментики.",
+                    "В советский период здание сохранило торговый профиль, получив название «Кызыл-Тан» («Красная заря»), и было взято под государственную охрану как памятник архитектуры."
+                ],
+                context: "Здание иллюстрирует формирование торгового центра Верного вдоль Великого Шелкового пути (ныне пешеходная улица Жибек Жолы) и культурный синтез в архитектуре купеческих домов начала XX века.",
+                source: "Малиновская Е.Г., Проскурин В.Н. «Памятники истории и культуры Алматы»; фонды Музея истории города Алматы."
+            },
+            {
+                id: 3,
+                title: "Дом-музей Ахмета Байтурсынова",
+                epoch: "verny",
+                epochLabel: "Верненский период (XIX – нач. XX в.)",
+                year: "Конец XIX в. (мемориальные периоды: 1929 г., 1934–1937 гг.)",
+                architects: "Типовая усадебная архитектура Верного конца XIX века",
+                address: "г. Алматы, ул. Ахмета Байтурсынова, 60",
+                coords: "43.2496,76.9298",
+                svgKey: "baitursynov",
+                shortDesc: "Мемориальный дом-усадьба «Учителя нации», связанный с историей движения «Алаш», реформой казахской письменности и судьбой интеллигенции.",
+                facts: [
+                    "Одноэтажный кирпично-деревянный дом усадебного типа построен в конце XIX века в районе бывшей ул. Таранчинской (ныне ул. А. Байтурсынова).",
+                    "В этом доме Ахмет Байтурсынов (1872–1937) — ученый-лингвист, редактор газеты «Қазақ», один из основателей партии и правительства «Алаш» — жил с семьей в 1929 г. (до ссылки в Архангельскую область) и после возвращения в 1934–1937 гг.",
+                    "В октябре 1937 года из этого дома А. Байтурсынов был арестован в ходе массовых политических репрессий.",
+                    "В 1998 году к 125-летию со дня рождения просветителя в здании был официально открыт Дом-музей Ахмета Байтурсынова."
+                ],
+                context: "Мемориальный комплекс связывает городскую среду Алматы с интеллектуальной историей движения «Алаш» и трагическими страницами политических репрессий 1930-х годов против казахской интеллигенции.",
+                source: "Фонды Дома-музея Ахмета Байтурсынова и Центрального государственного музея РК; «Свод памятников истории и культуры города Алматы» (2006)."
+            },
+            {
+                id: 4,
+                title: "Театр оперы и балета им. Абая (ГАТОБ)",
+                epoch: "verny",
+                epochLabel: "Верненский период (XIX – нач. XX в.)",
+                year: "1936–1941 гг.",
+                architects: "Арх. Н. А. Круглов, Н. А. Простаков, Т. К. Басенов",
+                address: "г. Алматы, ул. Кабанбай батыра, 110",
+                coords: "43.2489,76.9458",
+                svgKey: "gatob",
+                shortDesc: "Монументальное здание эпохи сталинского ампира с глубокой интеграцией казахского национального орнамента и декора.",
+                facts: [
+                    "Проектирование началось в 1934 году (первоначальный проект Н. А. Круглова, переработанный и завершенный Н. А. Простаковым и первым казахским профессиональным архитектором Т. К. Басеновым).",
+                    "Торжественное открытие здания состоялось 7 ноября 1941 года; в 1945 году в честь 100-летия со дня рождения Абая Кунанбаева театру присвоено его имя.",
+                    "В годы Великой Отечественной войны в здании работали эвакуированные в Алма-Ату деятели советского театрального и киноискусства (Г. Уланова, С. Эйзенштейн и др.).",
+                    "Фасады и интерьеры декорированы рельефными фризами с мотивами казахских орнаментов («қошқар мүйіз» и др.), разработанными Т. К. Басеновым."
+                ],
+                context: "Ключевой памятник становления национальной профессиональной архитектуры Казахстана 1930–1940-х годов, демонстрирующий органичный синтез классической ордерной композиции и традиционного декоративного искусства.",
+                source: "Басенов Т.К. «Орнамент Казахстана в архитектуре» (1957); ЦГАНТД РК (проектная документация ГАТОБ)."
+            },
+            {
+                id: 5,
+                title: "Дворец Республики",
+                epoch: "modernism",
+                epochLabel: "Советский модернизм (1960–1980-е)",
+                year: "1970 г. (реконструкция 2010–2011 гг.)",
+                architects: "Арх. В. Ю. Ким, Ю. Г. Ратушный, Н. И. Рипинский, Л. Л. Ухоботов и др.",
+                address: "г. Алматы, пр. Достык, 56 (площадь Абая)",
+                coords: "43.2422,76.9575",
+                svgKey: "palace",
+                shortDesc: "Визитная карточка алматинского советского модернизма с «парящей» золотистой кровлей и место подписания Алма-Атинской декларации 1991 года.",
+                facts: [
+                    "Открыт в 1970 году как Дворец культуры им. В. И. Ленина; авторский коллектив удостоен Государственной премии СССР в области архитектуры за 1971 год.",
+                    "Главный архитектурный прием — массивный золотистый козырек кровли («парящая крыша»), визуально оторванный от остекленного фойе и опирающийся на 8 железобетонных опор.",
+                    "21 декабря 1991 года в этом здании руководителями 11 бывших союзных республик была подписана Алма-Атинская декларация о целях и принципах СНГ.",
+                    "Указом Президента РК в декабре 1991 года сооружение переименовано во Дворец Республики."
+                ],
+                context: "Образец «южного» советского модернизма, в котором пластика кровли переосмысляет силуэт казахской юрты и горных вершин, а само здание стало местом важнейшего политического акта распада СССР и становления суверенного Казахстана.",
+                source: "ЦГАНТД РК; «Свод памятников истории и культуры города Алматы» (2006), с. 166–168."
+            },
+            {
+                id: 6,
+                title: "Высокогорный каток и плотина Медеу",
+                epoch: "modernism",
+                epochLabel: "Советский модернизм (1960–1980-е)",
+                year: "1966–1972 гг.",
+                architects: "Арх. В. З. Кацев, А. С. Кайнарбаев; инж. С. Б. Матвеев, М. В. Плахотников",
+                address: "г. Алматы, урочище Медеу, ул. Горная, 465 (1691 м над ур. моря)",
+                coords: "43.1575,77.0589",
+                svgKey: "medeu",
+                shortDesc: "Уникальный высокогорный спорткомплекс («кузница мировых рекордов») и грандиозная селезащитная плотина в ущелье Малой Алматинки.",
+                facts: [
+                    "21 октября 1966 года и 14 апреля 1967 года в урочище Медеу были проведены уникальные направленные взрывы для создания первой очереди каменно-набросной селезащитной плотины.",
+                    "15 июля 1973 года плотина Медеу (высотой 110 м, позже наращенная до 150 м) приняла и удержала разрушительный гляциальный сель объемом свыше 5 млн кубометров, защитив Алма-Ату от катастрофы.",
+                    "Высокогорный спорткомплекс «Медеу» с искусственным ледовым полем площадью 10,5 тыс. кв. м открыт в декабре 1972 года; за создание комплекса авторы удостоены Государственной премии СССР (1975).",
+                    "На льду «Медеу» за всю историю установлено свыше 200 мировых рекордов в конькобежном спорте."
+                ],
+                context: "Симбиоз гидротехнической инженерии и архитектуры модернизма: плотина решила многовековую проблему защиты города от селей Заилийского Алатау, а каток превратил Алма-Ату в мировой центр зимнего спорта.",
+                source: "ЦГАНТД РК (материалы строительства селезащитной плотины и ВСК «Медеу»); фонды Центрального государственного музея РК."
+            },
+            {
+                id: 7,
+                title: "Гостиница «Казахстан»",
+                epoch: "modernism",
+                epochLabel: "Советский модернизм (1960–1980-е)",
+                year: "1977 г.",
+                architects: "Арх. Ю. Г. Ратушный, Л. Л. Ухоботов; констр. А. К. Деев, Н. Л. Матвиец",
+                address: "г. Алматы, пр. Достык, 52/2",
+                coords: "43.2450,76.9571",
+                svgKey: "hotelkz",
+                shortDesc: "26-этажный сейсмостойкий небоскреб высотой 102 метра с золотистой «короной» — инженерный прорыв в 9-балльной сейсмической зоне.",
+                facts: [
+                    "Построена в 1977 году; высота здания составляет 102 метра (26 этажей) — до 2008 года оставалась самым высоким зданием Алматы.",
+                    "Впервые в мировой практике высотное здание такой этажности возведено в зоне 9-балльной сейсмичности с применением метода скользящей опалубки.",
+                    "Конструктивную устойчивость обеспечивает монолитное железобетонное ядро жесткости с поперечными диафрагмами и гибким фундаментом.",
+                    "В 1979 году авторский коллектив архитекторов и конструкторов был удостоен Государственной премии Казахской ССР им. Ч. Валиханова."
+                ],
+                context: "Здание опровергло существовавший десятилетиями после землетрясений 1887 и 1911 гг. барьер малоэтажности в Алма-Ате и стало главным высотным ориентиром города с узнаваемым силуэтом «короны».",
+                source: "ЦГАНТД РК; «Свод памятников истории и культуры города Алматы» (2006), с. 172–173."
+            },
+            {
+                id: 8,
+                title: "Монумент Независимости Казахстана",
+                epoch: "independence",
+                epochLabel: "Независимый Казахстан",
+                year: "1996 г.",
+                architects: "Рук. авторского коллектива Ш. Е. Валиханов; скульпторы А. Жумабай, Н. Далбай и др.",
+                address: "г. Алматы, Площадь Республики",
+                coords: "43.2383,76.9454",
+                svgKey: "monument",
+                shortDesc: "Главный архитектурно-скульптурный символ суверенного Казахстана, отсылающий к сакскому «Золотому человеку» и вехам государственности.",
+                facts: [
+                    "Торжественно открыт 16 декабря 1996 года к 5-летию принятия Конституционного закона «О государственной независимости Республики Казахстан» (16 декабря 1991 г.).",
+                    "Центральная 28-метровая стела увенчана 6-метровой фигурой сакского воина («Золотого человека», обнаруженного в 1969–1970 гг. в Иссыкском кургане) верхом на крылатом барсе.",
+                    "У основания стелы размещены скульптурные образы «Мудрец-Небо», «Мать-Земля», дети на жеребятах и 10 бронзовых барельефов по периметру стилобата.",
+                    "Барельефы последовательно раскрывают ключевые этапы истории: от саков и тюркских каганатов до образования Казахского ханства, борьбы с джунгарами, событий 1986 года и провозглашения независимости."
+                ],
+                context: "Установка монумента на Площади Республики зафиксировала историческую преемственность современной государственности Республики Казахстан и мемориализировала место декабрьских событий 1986 года («Желтоқсан»).",
+                source: "Фонды Центрального государственного музея РК; «Свод памятников истории и культуры города Алматы» (2006), с. 270–271."
+            }
+        ];
+
+        // 6 вопросов для тренажера самопроверки
+        const quizQuestions = [
+            {
+                q: "1. Какой инженер и архитектор руководил строительством Вознесенского собора (1904–1907) и спроектировал Дом тканей «Кызыл-Тан» (1912) в Верном?",
+                options: ["А. П. Зенков", "Т. К. Басенов", "Ю. Г. Ратушный"],
+                correct: 0,
+                explanation: "Верно! Военный инженер и архитектор Андрей Павлович Зенков разработал сейсмостойкие деревянные конструкции Вознесенского собора и торгового дома купца И. Габдулвалиева («Кызыл-Тан»)."
+            },
+            {
+                q: "2. Кто из перечисленных зодчих является первым профессиональным казахским архитектором, разработавшим национальный орнаментальный декор для здания ГАТОБ им. Абая?",
+                options: ["Ш. Е. Валиханов", "Т. К. Басенов", "В. З. Кацев"],
+                correct: 1,
+                explanation: "Верно! Толеу Кульчаманович Басенов (1909–1976) — первый казахский профессиональный архитектор, соавтор здания ГАТОБ им. Абая и автор труда «Орнамент Казахстана в архитектуре»."
+            },
+            {
+                q: "3. Какое важнейшее политическое событие произошло 21 декабря 1991 года в здании Дворца Республики в Алматы?",
+                options: ["Принятие первой Конституции РК", "Подписание Алма-Атинской декларации о целях и принципах СНГ", "Принятие Указа о переносе столицы в Акмолу"],
+                correct: 1,
+                explanation: "Верно! 21 декабря 1991 года во Дворце Республики руководители 11 бывших союзных республик подписали Алма-Атинскую декларацию, оформившую создание СНГ."
+            },
+            {
+                q: "4. В каком году селезащитная плотина Медеу приняла и удержала катастрофический гляциальный сель объемом свыше 5 млн кубометров, защитив Алма-Ату?",
+                options: ["1966 г.", "1973 г.", "1986 г."],
+                correct: 1,
+                explanation: "Верно! 15 июля 1973 года плотина Медеу выдержала мощнейший сель в ущелье Малой Алматинки, подтвердив надежность инженерного проекта."
+            },
+            {
+                q: "5. Какая конструктивная технология впервые в мировой практике позволила возвести 26-этажную гостиницу «Казахстан» (1977) в 9-балльной сейсмической зоне?",
+                options: ["Монолитное железобетонное ядро жесткости методом скользящей опалубки", "Деревянный каркас на сваях", "Крупнопанельная бескаркасная кладка"],
+                correct: 0,
+                explanation: "Верно! Высотка возведена методом скользящей опалубки с центральным монолитным железобетонным ядром жесткости и диафрагмами."
+            },
+            {
+                q: "6. Кто возглавил авторский коллектив создателей Монумента Независимости на Площади Республики (1996 г.), увенчанного фигурой «Золотого человека»?",
+                options: ["Шота Валиханов", "Николай Рипинский", "Константин Борисоглебский"],
+                correct: 0,
+                explanation: "Верно! Руководителем авторского коллектива Монумента Независимости (открыт 16 декабря 1996 г.) выступил архитектор и скульптор Шота Едрисович Валиханов."
+            }
+        ];
+
+        let currentEpoch = 'all';
+        let searchQuery = '';
+        let answeredQuestions = {};
+
+        // Отрисовка сетки карточек
+        function renderObjects() {
+            const grid = document.getElementById('objectsGrid');
+            const emptyState = document.getElementById('emptyState');
+
+            const filtered = architectureObjects.filter(obj => {
+                const matchesEpoch = currentEpoch === 'all' || obj.epoch === currentEpoch;
+                const q = searchQuery.toLowerCase().trim();
+                const matchesSearch = !q ||
+                    obj.title.toLowerCase().includes(q) ||
+                    obj.architects.toLowerCase().includes(q) ||
+                    obj.year.toLowerCase().includes(q) ||
+                    obj.shortDesc.toLowerCase().includes(q) ||
+                    obj.facts.some(f => f.toLowerCase().includes(q));
+                return matchesEpoch && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(obj => {
+                const badgeStyle = obj.epoch === 'verny'
+                    ? 'bg-emeraldDeep-50 text-emeraldDeep-800 border-emeraldDeep-200'
+                    : obj.epoch === 'modernism'
+                        ? 'bg-terracotta-50 text-terracotta-700 border-terracotta-500/30'
+                        : 'bg-stone-100 text-stone-800 border-stone-300';
+
+                return `
+                    <article onclick="openObjectModal(${obj.id})" class="group cursor-pointer bg-white rounded-2xl border border-paper-200 p-5 shadow-sm hover:shadow-xl hover:border-emeraldDeep-700/60 hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between">
+                        <div>
+                            <!-- Верхняя строка: SVG силуэт + год -->
+                            <div class="flex items-start justify-between gap-3 mb-4">
+                                <div class="w-14 h-14 rounded-2xl bg-paper-50 border border-paper-200 flex items-center justify-center text-emeraldDeep-700 group-hover:bg-emeraldDeep-700 group-hover:text-amber-300 transition-colors">
+                                    ${architecturalSvgs[obj.svgKey]}
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-paper-100 text-stone-700 font-mono text-xs font-semibold">
+                                    ${obj.year.split('(')[0].trim()}
+                                </span>
+                            </div>
+
+                            <span class="inline-block px-2.5 py-0.5 rounded-md border text-[11px] font-semibold mb-2.5 ${badgeStyle}">
+                                ${obj.epochLabel.split('(')[0].trim()}
+                            </span>
+
+                            <h3 class="font-serif text-xl font-bold text-stone-900 group-hover:text-emeraldDeep-800 transition-colors mb-1.5 leading-snug">
+                                ${obj.title}
+                            </h3>
+
+                            <p class="text-xs font-medium text-terracotta-600 mb-3">
+                                ${obj.architects}
+                            </p>
+
+                            <p class="text-xs sm:text-sm text-stone-600 leading-relaxed line-clamp-3 mb-4">
+                                ${obj.shortDesc}
+                            </p>
+                        </div>
+
+                        <div class="pt-3 border-t border-paper-100 flex items-center justify-between text-xs font-semibold text-emeraldDeep-800 group-hover:text-terracotta-600 transition-colors">
+                            <span>Открыть досье</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Поиск и фильтрация
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderObjects();
+        });
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-emeraldDeep-700', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-paper-100', 'text-stone-700');
+                });
+                btn.classList.add('active', 'bg-emeraldDeep-700', 'text-white', 'shadow-sm');
+                btn.classList.remove('bg-paper-100', 'text-stone-700');
+                currentEpoch = btn.dataset.epoch;
+                renderObjects();
+            });
+        });
+
+        function resetFilters() {
+            currentEpoch = 'all';
+            searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('active', 'bg-emeraldDeep-700', 'text-white', 'shadow-sm');
+                b.classList.add('bg-paper-100', 'text-stone-700');
+            });
+            const allBtn = document.querySelector('[data-epoch="all"]');
+            allBtn.classList.add('active', 'bg-emeraldDeep-700', 'text-white', 'shadow-sm');
+            allBtn.classList.remove('bg-paper-100', 'text-stone-700');
+            renderObjects();
+        }
+
+        // Модальное окно досье объекта
+        function openObjectModal(id) {
+            const obj = architectureObjects.find(item => item.id === id);
+            if (!obj) return;
+
+            document.getElementById('modalSvgBox').innerHTML = architecturalSvgs[obj.svgKey];
+            document.getElementById('modalEpochBadge').textContent = obj.epochLabel;
+            document.getElementById('modalTitle').textContent = obj.title;
+            document.getElementById('modalAddress').textContent = obj.address;
+            document.getElementById('modalYear').textContent = obj.year;
+            document.getElementById('modalArchitects').textContent = obj.architects;
+
+            document.getElementById('modalFacts').innerHTML = obj.facts.map(f => `<li>${f}</li>`).join('');
+            document.getElementById('modalContext').textContent = obj.context;
+            document.getElementById('modalSource').textContent = obj.source;
+
+            // Ссылки на Google Maps и 2GIS по координатам и названию
+            const [lat, lon] = obj.coords.split(',');
+            document.getElementById('modalGoogleLink').href = `https://www.google.com/maps/search/?api=1&query=${lat},${lon}`;
+            document.getElementById('modal2gisLink').href = `https://2gis.kz/almaty/geo/${lon}%2C${lat}`;
+
+            document.getElementById('objectModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeObjectModal() {
+            document.getElementById('objectModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function toggleGuideModal(show) {
+            const modal = document.getElementById('guideModal');
+            if (show) {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        window.addEventListener('click', (e) => {
+            if (e.target.id === 'objectModal') closeObjectModal();
+            if (e.target.id === 'guideModal') toggleGuideModal(false);
+        });
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeObjectModal();
+                toggleGuideModal(false);
+            }
+        });
+
+        // Логика тренажера самопроверки
+        function renderQuiz() {
+            const container = document.getElementById('quizContainer');
+            container.innerHTML = quizQuestions.map((item, qIdx) => {
+                const userAnswer = answeredQuestions[qIdx];
+                const isAnswered = userAnswer !== undefined;
+
+                const optionsHtml = item.options.map((opt, oIdx) => {
+                    let btnStyle = 'bg-white/10 hover:bg-white/20 border-white/15 text-white';
+                    if (isAnswered) {
+                        if (oIdx === item.correct) {
+                            btnStyle = 'bg-emerald-600/90 border-emerald-400 text-white font-semibold';
+                        } else if (oIdx === userAnswer && userAnswer !== item.correct) {
+                            btnStyle = 'bg-rose-600/90 border-rose-400 text-white';
+                        } else {
+                            btnStyle = 'bg-white/5 border-white/10 text-white/45';
+                        }
+                    }
+
+                    return `
+                        <button ${isAnswered ? 'disabled' : ''} onclick="selectAnswer(${qIdx}, ${oIdx})"
+                            class="w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm transition-all ${btnStyle}">
+                            ${opt}
+                        </button>
+                    `;
+                }).join('');
+
+                const explanationHtml = isAnswered ? `
+                    <div class="mt-3 p-3.5 rounded-xl text-xs sm:text-sm ${userAnswer === item.correct ? 'bg-emerald-950/60 border border-emerald-500/40 text-emerald-100' : 'bg-rose-950/60 border border-rose-500/40 text-rose-100'}">
+                        ${userAnswer === item.correct ? item.explanation : 'Неверно. ' + item.explanation}
+                    </div>
+                ` : '';
+
+                return `
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10">
+                        <p class="font-semibold text-sm sm:text-base text-white mb-3.5">${item.q}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                            ${optionsHtml}
+                        </div>
+                        ${explanationHtml}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectAnswer(qIdx, oIdx) {
+            if (answeredQuestions[qIdx] !== undefined) return;
+            answeredQuestions[qIdx] = oIdx;
+
+            let score = 0;
+            Object.keys(answeredQuestions).forEach(key => {
+                if (answeredQuestions[key] === quizQuestions[key].correct) score++;
+            });
+
+            document.getElementById('quizScoreBadge').textContent = `${score} / ${quizQuestions.length}`;
+            renderQuiz();
+
+            if (Object.keys(answeredQuestions).length === quizQuestions.length) {
+                const resultBox = document.getElementById('quizResultBox');
+                const resultTitle = document.getElementById('quizResultTitle');
+                const resultText = document.getElementById('quizResultText');
+
+                resultBox.classList.remove('hidden');
+                resultTitle.textContent = `Итоговый результат: ${score} из ${quizQuestions.length}`;
+
+                if (score === 6) {
+                    resultText.textContent = 'Превосходно! Вы точно знаете архитекторов, даты и исторические события всех эпох застройки Алматы.';
+                } else if (score >= 4) {
+                    resultText.textContent = 'Хороший результат! Повторите карточки объектов, вызвавших затруднения, перед защитой или рубежным контролем.';
+                } else {
+                    resultText.textContent = 'Рекомендуем открыть досье каждого памятника в каталоге выше и пройти тренажер повторно.';
+                }
+            }
+        }
+
+        function resetQuiz() {
+            answeredQuestions = {};
+            document.getElementById('quizScoreBadge').textContent = `0 / ${quizQuestions.length}`;
+            document.getElementById('quizResultBox').classList.add('hidden');
+            renderQuiz();
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderObjects();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
